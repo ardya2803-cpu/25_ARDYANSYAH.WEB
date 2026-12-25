@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Pembelian</title>
+</head>
+<body>
+    <h2>Form Pembelian Buku</h2>
+
+    <form action="prosesBeli.php" method="POST">
+        <label>Jumlah Novel:</label>
+        <input type="number" name="beliNovel" min="0" required>
+        <br><br>
+
+        <label>Jumlah Buku:</label>
+        <input type="number" name="beliBuku" min="0" required>
+        <br><br>
+
+        <button type="submit">Beli</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>One Piece Website</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">ONE PIECE</a>
+
+        <button class="navbar-toggler" type="button"
+            data-toggle="collapse"
+            data-target="#menuNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuNavbar">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#tentang">Tentang</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#karakter">Karakter</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Jumbotron -->
+    <div class="container mt-4">
+        <div class="jumbotron">
+            <h1>Welcome to One Piece</h1>
+            <p>
+                One Piece adalah cerita petualangan tentang
+                Monkey D. Luffy dan teman-temannya dalam
+                mencari harta karun legendaris.
+            </p>
+            <a href="#tentang" class="btn btn-primary">
+                Selengkapnya
+            </a>
+        </div>
+    </div>
+
+    <!-- Gambar -->
+    <div class="container" id="tentang">
+        <h3 class="text-center mb-4">Tentang One Piece</h3>
+
+        <div class="text-center">
+            <img src="one piece.jpg"
+                class="img-fluid rounded"
+                alt="One Piece"
+                style="max-height: 400px;">
+        </div>
+
+        <p class="text-center mt-3">
+            One Piece merupakan anime dan manga petualangan
+            yang memiliki banyak karakter dan cerita menarik.
+        </p>
+    </div>
+
+    <!-- Card Karakter -->
+    <div class="container mt-5" id="karakter">
+        <h3 class="text-center mb-4">Karakter Utama</h3>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Monkey D. Luffy</h5>
+                        <p class="card-text">
+                            Kapten Bajak Laut Topi Jerami
+                            yang bercita-cita menjadi Raja Bajak Laut.
+                        </p>
+                        <a href="#" class="btn btn-primary">
+                            Lihat
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Roronoa Zoro</h5>
+                        <p class="card-text">
+                            Pendekar pedang yang memiliki
+                            impian menjadi pendekar terkuat.
+                        </p>
+                        <a href="#" class="btn btn-success">
+                            Lihat
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Nami</h5>
+                        <p class="card-text">
+                            Navigator kelompok Topi Jerami
+                            yang ahli dalam membaca peta.
+                        </p>
+                        <a href="#" class="btn btn-warning">
+                            Lihat
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <p>Website One Piece - Praktikum Bootstrap</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
